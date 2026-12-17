@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm @pavanicheja12 👋</h1>
-  <p><strong>Software development · UI/UX · Web and mobile</strong></p>
+  <p><strong>Building web applications with React, TypeScript, and Java</strong></p>
   <p>
     <a href="https://github.com/pavanicheja12">GitHub profile</a>
     ·
@@ -12,36 +12,32 @@
 
 ### About
 
-- I enjoy turning ideas into useful software and learning by building.
-- I explore web development, mobile apps, and applied AI through hands-on projects.
-- I am interested in internship opportunities in software development and UI/UX.
+I build web application prototypes, from user-facing React interfaces to Java/Spring Boot backend workflows. I am interested in software engineering internships where I can keep learning and contribute to practical products.
 
 ### Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,html,css,flutter,react,vite,supabase,github&perline=5" alt="TypeScript, JavaScript, Java, HTML, CSS, Flutter, React, Vite, Supabase, and GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,react,vite,spring,postgres,supabase,tailwind,nodejs,github&perline=6" alt="TypeScript, JavaScript, Java, React, Vite, Spring, PostgreSQL, Supabase, Tailwind CSS, Node.js, and GitHub" />
 </p>
 
-`TypeScript` · `JavaScript` · `Java` · `HTML` · `CSS` · `Flutter` · `React` · `Vite` · `Supabase`
+`TypeScript` · `React` · `Java` · `Spring Boot` · `PostgreSQL` · `Vite` · `Supabase` · `Tailwind CSS` · `Node.js`
 
 ### Selected projects
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
-| [SKINVERSE](https://github.com/pavanicheja12/SKINVERSE) | Skin analysis and skincare product analysis tracker. | TypeScript |
-| [Suit-yourself](https://github.com/pavanicheja12/Suit-yourself) | Platform connecting customers with local tailoring services. | TypeScript |
+| [job-distribution](https://github.com/pavanicheja12/job-distribution) | Distributed job-scheduler project with independent workers, retries, PostgreSQL, and a React operations dashboard. | Java · Spring Boot · PostgreSQL · React |
+| [SKINVERSE](https://github.com/pavanicheja12/SKINVERSE) | Skincare education prototype with AI-assisted analysis, routines, product reviews, and progress tracking; not a medical diagnostic tool. | React · TypeScript · Node.js |
 | [StudentPath](https://github.com/pavanicheja12/student-ai) | Student journey analytics prototype for attendance, assessments, interventions, and outcomes. | React · Vite · Supabase |
-| [job-distribution](https://github.com/pavanicheja12/job-distribution) | Java project focused on organizing and distributing work. | Java |
-| [Portfolio](https://github.com/pavanicheja12/Portfolio-) | Portfolio project. | HTML |
+| [Suit-yourself](https://github.com/pavanicheja12/Suit-yourself) | React/TypeScript frontend prototype exploring tailor discovery, booking, and order-tracking flows. | React · TypeScript · Vite |
 
 ### Current interests
 
 - Designing clear, accessible user interfaces
-- Building useful web applications and API-driven experiences
-- Learning through mobile and applied AI projects
+- Building reliable backend workflows and API-driven products
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting. Explore my repositories to see what I'm building.</sub>
+  <sub>Thanks for visiting — explore the repositories to see the projects and their current scope.</sub>
 </div>
