@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Suit Yourself — interface prototype illustration</title>
+  <desc>An illustrative service discovery interface for the tailoring prototype, not a product screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#090909"/>
+      <stop offset=".62" stop-color="#151515"/>
+      <stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#F5F5F5" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+  <path d="M0 1H1200" stroke="#8B0000" stroke-width="2"/>
+  <text x="60" y="62" fill="#FF3030" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PRODUCT DESIGN  /  02</text>
+  <text x="60" y="141" fill="#F5F5F5" font-family="Georgia,serif" font-size="55" font-weight="700" letter-spacing="-2">SUIT YOURSELF</text>
+  <text x="62" y="190" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="14">A clearer path from discovery to service.</text>
+  <text x="62" y="255" fill="#F5F5F5" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">DISCOVER  /  BOOK  /  TRACK</text>
+  <text x="62" y="306" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="2">12 ROUTED SCREENS  ·  FRONTEND PROTOTYPE</text>
+  <rect x="708" y="55" width="428" height="250" rx="12" fill="#090909" fill-opacity=".72" stroke="#A5A5A5" stroke-opacity=".3"/>
+  <path d="M708 88H1136" stroke="#A5A5A5" stroke-opacity=".25"/>
+  <circle cx="729" cy="72" r="4" fill="#C1121F"/>
+  <circle cx="744" cy="72" r="4" fill="#A5A5A5" fill-opacity=".55"/>
+  <circle cx="759" cy="72" r="4" fill="#A5A5A5" fill-opacity=".3"/>
+  <rect x="731" y="107" width="157" height="174" rx="8" fill="#151515" stroke="#8B0000" stroke-opacity=".8"/>
+  <circle cx="810" cy="160" r="34" fill="#242424" stroke="#C1121F"/>
+  <path d="M794 160C794 150 800 144 810 144C820 144 826 150 826 160C826 170 820 176 810 176C800 176 794 170 794 160Z" fill="none" stroke="#F5F5F5" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M795 215H865M795 229H849M795 257H837" stroke="#A5A5A5" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+  <rect x="908" y="107" width="202" height="76" rx="8" fill="#151515" stroke="#A5A5A5" stroke-opacity=".25"/>
+  <text x="928" y="134" fill="#FF3030" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1">01  DISCOVER</text>
+  <path d="M928 153H1087" stroke="#A5A5A5" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+  <rect x="908" y="197" width="202" height="84" rx="8" fill="#151515" stroke="#A5A5A5" stroke-opacity=".25"/>
+  <text x="928" y="225" fill="#FF3030" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1">02  SERVICE FLOW</text>
+  <path d="M928 245H1087M928 261H1048" stroke="#A5A5A5" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+</svg>

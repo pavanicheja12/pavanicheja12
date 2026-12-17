@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <title>Crimson Noir — Pavani Cheja</title>
+  <desc>A black and crimson geometric identity banner for a UI/UX designer and design engineer.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#090909"/>
+      <stop offset=".58" stop-color="#151515"/>
+      <stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#C1121F" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#8B0000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#F5F5F5" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="390" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="390" rx="18" fill="url(#grid)"/>
+  <ellipse cx="1010" cy="188" rx="285" ry="250" fill="url(#light)"/>
+  <path d="M0 1H1200" stroke="#FF3030" stroke-width="2"/>
+  <path d="M72 318H1128" stroke="#8B0000" stroke-opacity=".85"/>
+  <path d="M760 0V318M794 0V318" stroke="#F5F5F5" stroke-opacity=".08"/>
+  <path d="M72 336H235M72 344H174" stroke="#FF3030" stroke-width="2"/>
+  <text x="78" y="71" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="3">CRIMSON NOIR  /  DESIGN ENGINEERING</text>
+  <text x="72" y="174" fill="#F5F5F5" font-family="Arial,Helvetica,sans-serif" font-size="69" font-weight="700" letter-spacing="-3">PAVANI CHEJA</text>
+  <text x="78" y="221" fill="#F5F5F5" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">UI/UX DESIGNER  ·  DESIGN ENGINEER</text>
+  <text x="78" y="252" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2">ASPIRING SOFTWARE DEVELOPER</text>
+  <text x="78" y="294" fill="#F5F5F5" font-family="Georgia,serif" font-size="20" font-style="italic">Designing interfaces. Building software.</text>
+  <circle cx="970" cy="177" r="118" fill="none" stroke="#8B0000" stroke-width="1"/>
+  <circle cx="970" cy="177" r="96" fill="#090909" fill-opacity=".54" stroke="#FF3030" stroke-opacity=".72" stroke-width="2"/>
+  <circle cx="970" cy="177" r="75" fill="none" stroke="#A5A5A5" stroke-opacity=".3" stroke-dasharray="2 8"/>
+  <path d="M856 177H894M1046 177H1084M970 63V101M970 253V291" stroke="#FF3030" stroke-width="2"/>
+  <path d="M860 125L887 139M1053 215L1080 229M860 229L887 215M1053 139L1080 125" stroke="#C1121F" stroke-opacity=".8"/>
+  <text x="970" y="194" fill="#F5F5F5" font-family="Georgia,serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-4">P/C</text>
+  <text x="970" y="224" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="3">IDEA  /  INTERFACE  /  SYSTEM</text>
+  <text x="78" y="366" fill="#A5A5A5" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2">NARASARAOPET ENGINEERING COLLEGE  ·  CSE / AI &amp; ML  ·  2028</text>
+  <text x="1124" y="366" fill="#FF3030" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" text-anchor="end" letter-spacing="2">01 — 05</text>
+</svg>
