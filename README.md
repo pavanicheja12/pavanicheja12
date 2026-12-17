@@ -1,52 +1,47 @@
 <div align="center">
   <h1>Hi, I'm @pavanicheja12 👋</h1>
-  <p><strong>I build practical software and learn by bringing ideas to life.</strong></p>
+  <p><strong>Software development · UI/UX · Web and mobile</strong></p>
   <p>
     <a href="https://github.com/pavanicheja12">GitHub profile</a>
     ·
-    <a href="https://github.com/pavanicheja12?tab=repositories">Browse my projects</a>
+    <a href="https://github.com/pavanicheja12?tab=repositories">Browse my repositories</a>
   </p>
 </div>
 
 ---
 
-### About me
+### About
 
-- Interested in software development, UI/UX, and building useful digital products.
-- Exploring web development, mobile apps, and applied AI through hands-on projects.
-- Interested in internship opportunities where I can keep learning and contribute to a team.
-
-### Featured projects
-
-| Project | What it is |
-| --- | --- |
-| [GitHub Profile Explorer](https://github.com/pavanicheja12/github-profile-explorer) | A searchable explorer for public GitHub profiles, repositories, and activity. An expanded React and TypeScript version is currently in development. |
-| [SKINVERSE](https://github.com/pavanicheja12/SKINVERSE) | A skin analysis and skincare product analysis tracker. |
-| [Suit-yourself](https://github.com/pavanicheja12/Suit-yourself) | A platform connecting customers with local tailoring services. |
-| [job-distribution](https://github.com/pavanicheja12/job-distribution) | A Java project focused on organizing and distributing work. |
-| [StudentPath](https://github.com/pavanicheja12/student-ai) | A student journey analytics prototype built with React, Vite, and Supabase. Its README describes attendance, assessments, interventions, and outcomes in an educator dashboard. |
-| [Portfolio](https://github.com/pavanicheja12/Portfolio-) | A portfolio project built with HTML. |
+- I enjoy turning ideas into useful software and learning by building.
+- I explore web development, mobile apps, and applied AI through hands-on projects.
+- I am interested in internship opportunities in software development and UI/UX.
 
 ### Technologies
 
-**Languages and frameworks**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,html,css,flutter,react,vite,supabase,github&perline=5" alt="TypeScript, JavaScript, Java, HTML, CSS, Flutter, React, Vite, Supabase, and GitHub" />
+</p>
 
-`TypeScript` · `JavaScript` · `Java` · `HTML` · `CSS` · `Flutter` · `React` · `Vite`
+`TypeScript` · `JavaScript` · `Java` · `HTML` · `CSS` · `Flutter` · `React` · `Vite` · `Supabase`
 
-**Tools and platforms**
+### Selected projects
 
-`Supabase` · `GitHub`
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [SKINVERSE](https://github.com/pavanicheja12/SKINVERSE) | Skin analysis and skincare product analysis tracker. | TypeScript |
+| [Suit-yourself](https://github.com/pavanicheja12/Suit-yourself) | Platform connecting customers with local tailoring services. | TypeScript |
+| [StudentPath](https://github.com/pavanicheja12/student-ai) | Student journey analytics prototype for attendance, assessments, interventions, and outcomes. | React · Vite · Supabase |
+| [job-distribution](https://github.com/pavanicheja12/job-distribution) | Java project focused on organizing and distributing work. | Java |
+| [Portfolio](https://github.com/pavanicheja12/Portfolio-) | Portfolio project. | HTML |
 
-These technologies are based on the languages and project documentation in my repositories.
+### Current interests
 
-### What I am exploring
-
-- Building thoughtful, accessible web interfaces
-- Connecting user-facing applications to APIs and data services
-- Learning through web, mobile, and applied AI projects
+- Designing clear, accessible user interfaces
+- Building useful web applications and API-driven experiences
+- Learning through mobile and applied AI projects
 
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by. Feel free to explore my repositories and follow along as I build.</sub>
+  <sub>Thanks for visiting. Explore my repositories to see what I'm building.</sub>
 </div>
