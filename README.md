@@ -2,11 +2,11 @@
 
 # I think in interfaces.<br/>I build in code.
 
-**PAVANI CHEJA** / UI/UX DESIGNER / DESIGN ENGINEER / CSE (AI & ML) / INDIA
+**PAVANI CHEJA** / UI/UX DESIGNER / DESIGN ENGINEER / ASPIRING SOFTWARE DEVELOPER / CSE (AI & ML) / INDIA
 
 I'm a computer science student exploring how thoughtful interface design and practical software engineering can make digital products easier to use.
 
-[LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Email](mailto:pavaicheja12@gmail.com) / [Repositories](https://github.com/pavanicheja12?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Email](mailto:pavanicheja12@gmail.com) / [Repositories](https://github.com/pavanicheja12?tab=repositories)
 
 <br clear="right" />
 
@@ -14,25 +14,13 @@ I'm a computer science student exploring how thoughtful interface design and pra
 
 ## Selected work
 
-### GitHub Intelligence
-
-**Developer tools / Product design**
-
-A browser-based GitHub profile and repository explorer that turns public developer data into a clearer view of a person’s work.
-
-`React` `TypeScript` `Vite` `GitHub REST API`
-
----
-
 ### Distributed Job Scheduler
 
 **Backend systems / Operations dashboard**
 
 A Java and Spring Boot scheduler with PostgreSQL persistence, independent workers, retry handling, and a React operations dashboard.
 
-<a href="https://github.com/pavanicheja12/job-distribution">
-  <img src="https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-job-distribution.svg" width="100%" alt="Illustrative system visual for the Distributed Job Scheduler; not a product screenshot." />
-</a>
+[![Illustrative system visual for the Distributed Job Scheduler; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-job-distribution.svg)](https://github.com/pavanicheja12/job-distribution)
 
 `Java` `Spring Boot` `PostgreSQL` `React`
 
@@ -48,9 +36,7 @@ A Java and Spring Boot scheduler with PostgreSQL persistence, independent worker
 
 A responsive React and TypeScript concept for discovering local tailors and exploring custom-clothing service flows.
 
-<a href="https://github.com/pavanicheja12/Suit-yourself">
-  <img src="https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-suit-yourself.svg" width="100%" alt="Illustrative interface visual for Suit Yourself; not a product screenshot." />
-</a>
+[![Illustrative interface visual for Suit Yourself; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-suit-yourself.svg)](https://github.com/pavanicheja12/Suit-yourself)
 
 `React` `TypeScript` `Vite`
 
@@ -66,9 +52,7 @@ A responsive React and TypeScript concept for discovering local tailors and expl
 
 A student-journey analytics concept for attendance, assessments, interventions, and role-aware dashboards.
 
-<a href="https://github.com/pavanicheja12/student-ai">
-  <img src="https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-studentpath.svg" width="100%" alt="Illustrative student-support dashboard with fictional interface elements; no real student data." />
-</a>
+[![Illustrative student-support dashboard with fictional interface elements; no real student data.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-studentpath.svg)](https://github.com/pavanicheja12/student-ai)
 
 `React` `JavaScript` `Vite` `Supabase`
 
@@ -90,11 +74,13 @@ A student-journey analytics concept for attendance, assessments, interventions, 
 
 ## About
 
-I'm studying **Computer Science Engineering with an AI & ML specialization** at **Narasaraopet Engineering College**, graduating in **2028**.
+I'm studying **Computer Science Engineering with an AI & ML specialization** at **Narasaraopet Engineering College**, graduating in **2028**. **CGPA: 8.0/10.**
 
 I'm interested in frontend engineering and product design internship opportunities where I can contribute, learn from a team, and build useful products.
 
-**Tools used across project work:** React / TypeScript / JavaScript / Java / Spring Boot / PostgreSQL / Vite / Supabase
+**Tools used across project work**
+
+![Icons for React, TypeScript, JavaScript, Java, Spring, PostgreSQL, Vite, Supabase, Python, C, and GitHub.](https://skillicons.dev/icons?i=react,ts,js,java,spring,postgres,vite,supabase,python,c,github&perline=6)
 
 <sub>These are tools used across the projects shown here, not a claim of equal proficiency in each.</sub>
 
@@ -104,6 +90,6 @@ I'm interested in frontend engineering and product design internship opportuniti
 
 Open to software engineering and product design internships.
 
-[Email Pavani](mailto:pavaicheja12@gmail.com) / [Connect on LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Explore GitHub](https://github.com/pavanicheja12)
+[Email Pavani](mailto:pavanicheja12@gmail.com) / [Connect on LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Explore GitHub](https://github.com/pavanicheja12)
 
 **DESIGN WITH INTENT / BUILD WITH CARE**
