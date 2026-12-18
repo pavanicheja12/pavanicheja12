@@ -14,51 +14,47 @@ I'm a computer science student exploring how thoughtful interface design and pra
 
 ## Selected work
 
-### Distributed Job Scheduler
+Three projects showing how I approach transactional systems, asynchronous work, and user-centered product flows.
+
+### 01 / [E-commerce Platform](https://github.com/pavanicheja12/E-commerce)
+
+**Backend engineering / Admin console**
+
+A Java 21 and Spring Boot commerce backend with a React and TypeScript admin console. It covers catalog, inventory reservations, checkout, and idempotent payment and webhook handling.
+
+[![Illustrative commerce architecture showing catalog, stock reservation, orders, sandbox payments, PostgreSQL, and Redis; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-ecommerce.svg)](https://github.com/pavanicheja12/E-commerce)
+
+`Java 21` `Spring Boot` `PostgreSQL` `Redis` `React` `TypeScript`
+
+<sub>Scope: payment and webhook flows use a sandbox gateway; the React app is an admin console, not a customer storefront.</sub>
+
+---
+
+### 02 / [Distributed Job Scheduler](https://github.com/pavanicheja12/job-distribution)
 
 **Backend systems / Operations dashboard**
 
-A Java and Spring Boot scheduler with PostgreSQL persistence, independent workers, retry handling, and a React operations dashboard.
+A Java and Spring Boot scheduler with PostgreSQL persistence, separate workers, retry handling, and a React operations dashboard.
 
 [![Illustrative system visual for the Distributed Job Scheduler; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-job-distribution.svg)](https://github.com/pavanicheja12/job-distribution)
 
 `Java` `Spring Boot` `PostgreSQL` `React`
 
-[View repository](https://github.com/pavanicheja12/job-distribution)
-
 <sub>Scope: included job handlers are simulations, not live integrations.</sub>
 
 ---
 
-### Suit Yourself
+### 03 / [Suit Yourself](https://github.com/pavanicheja12/Suit-yourself)
 
 **Service discovery / Frontend prototype**
 
-A responsive React and TypeScript concept for discovering local tailors and exploring custom-clothing service flows.
+A responsive 12-route React and TypeScript prototype for discovering local tailors and exploring custom-clothing service flows.
 
 [![Illustrative interface visual for Suit Yourself; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-suit-yourself.svg)](https://github.com/pavanicheja12/Suit-yourself)
 
 `React` `TypeScript` `Vite`
 
-[View repository](https://github.com/pavanicheja12/Suit-yourself)
-
-<sub>Scope: this is a 12-screen frontend prototype, not a live marketplace.</sub>
-
----
-
-### StudentPath
-
-**Education / Analytics prototype**
-
-A student-journey analytics concept for attendance, assessments, interventions, and role-aware dashboards.
-
-[![Illustrative student-support dashboard with fictional interface elements; no real student data.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-studentpath.svg)](https://github.com/pavanicheja12/student-ai)
-
-`React` `JavaScript` `Vite` `Supabase`
-
-[View repository](https://github.com/pavanicheja12/student-ai)
-
-<sub>Scope: a prototype with no claimed school deployment or real student outcomes.</sub>
+<sub>Scope: frontend prototype only; it is not a connected marketplace.</sub>
 
 ---
 
