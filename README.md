@@ -1,55 +1,28 @@
-<h1 align="center">PAVANI CHEJA</h1>
+<img align="right" src="https://avatars.githubusercontent.com/u/234456698?v=4&size=400" width="220" alt="Pavani Cheja" />
 
-<p align="center"><strong>UI/UX DESIGNER · DESIGN ENGINEER · ASPIRING SOFTWARE DEVELOPER</strong></p>
-<p align="center">Computer Science Engineering (AI &amp; ML) student exploring where thoughtful design meets practical software.</p>
-<p align="center"><a href="https://the-digital-archive.ai.studio">Portfolio</a> / <a href="https://www.linkedin.com/in/pavani-cheja-44b1a636b/">LinkedIn</a> / <a href="mailto:pavanicheja12@gmail.com">Email</a> / <a href="https://github.com/pavanicheja12?tab=repositories">Repositories</a></p>
+# I think in interfaces.<br/>I build in code.
 
-<p align="center"><img src="./assets/crimson-noir/hero-loop.gif" width="100%" alt="A cinematic 3D studio of layered charcoal and gunmetal panels, a crimson light sweep, and an abstract PC monogram." /></p>
-<p align="center"><sub><a href="./assets/crimson-noir/hero-still.jpg">View a static hero frame</a> · Original real-time 3D artwork, rendered for this profile.</sub></p>
+**PAVANI CHEJA** / UI/UX DESIGNER / DESIGN ENGINEER / ASPIRING SOFTWARE DEVELOPER / CSE (AI & ML) / INDIA
 
-## Design, then build
+I'm a computer science student exploring how thoughtful interface design and practical software engineering can make digital products easier to use.
 
-I like turning complex ideas into clear, usable interfaces, then learning what it takes to ship them reliably. My project work spans product concepts, frontend prototypes, and Java-based backend systems.
+[LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Email](mailto:pavanicheja12@gmail.com) / [Repositories](https://github.com/pavanicheja12?tab=repositories)
 
-<p align="center"><img src="./assets/crimson-noir/about-panel.jpg" width="100%" alt="An editorial 3D arrangement of dark architectural panels with restrained crimson accents." /></p>
-
-I'm studying **Computer Science Engineering with an AI &amp; ML specialization** at **Narasaraopet Engineering College**, graduating in **2028**. **CGPA: 8.0/10.** Based in India and interested in software engineering and product design internships.
-
-## Selected work
-
-The scenes below are art-directed interpretations of the projects, not screenshots of their interfaces.
-
-### 01 / E-commerce platform
-
-**Java 21 · Spring Boot · PostgreSQL · Redis · React · TypeScript**
-
-A commerce backend and admin console covering catalog, inventory reservations, checkout, and payment workflows.
-
-<p align="center"><a href="https://github.com/pavanicheja12/E-commerce"><img src="./assets/crimson-noir/ecommerce.jpg" width="100%" alt="3D commerce scene with product forms, inventory shelves, a checkout panel, and packages on a conveyor." /></a></p>
-
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/ecommerce-loop.gif" width="100%" alt="A subtle loop of packages moving along the commerce scene's conveyor." /></p>
-</details>
-
-[View repository](https://github.com/pavanicheja12/E-commerce)
-
-<sub>Scope: payment and webhook flows use a sandbox gateway; the React app is an admin console, not a customer storefront.</sub>
+<br clear="right" />
 
 ---
 
-### 02 / Distributed Job Scheduler
+## Selected work
 
-**Java 21 · Spring Boot · PostgreSQL · React**
+### Distributed Job Scheduler
 
-A scheduler with persistent jobs, separate workers, retry handling, and an operations dashboard.
+**Backend systems / Operations dashboard**
 
-<p align="center"><a href="https://github.com/pavanicheja12/job-distribution"><img src="./assets/crimson-noir/job-scheduler.jpg" width="100%" alt="3D job-scheduling scene with graphite worker columns and crimson-accented jobs moving along rails." /></a></p>
+A Java and Spring Boot scheduler with PostgreSQL persistence, independent workers, retry handling, and a React operations dashboard.
 
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/job-scheduler-loop.gif" width="100%" alt="A subtle loop of job blocks shifting along the scheduler rails." /></p>
-</details>
+[![Illustrative system visual for the Distributed Job Scheduler; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-job-distribution.svg)](https://github.com/pavanicheja12/job-distribution)
+
+`Java` `Spring Boot` `PostgreSQL` `React`
 
 [View repository](https://github.com/pavanicheja12/job-distribution)
 
@@ -57,85 +30,66 @@ A scheduler with persistent jobs, separate workers, retry handling, and an opera
 
 ---
 
-### 03 / Suit Yourself
+### Suit Yourself
 
-**React · TypeScript · Vite**
+**Service discovery / Frontend prototype**
 
-A responsive frontend concept for discovering local tailors and exploring custom-clothing service flows.
+A responsive React and TypeScript concept for discovering local tailors and exploring custom-clothing service flows.
 
-<p align="center"><a href="https://github.com/pavanicheja12/Suit-yourself"><img src="./assets/crimson-noir/suit-yourself.jpg" width="100%" alt="A sculptural crimson fabric study framed by a fine metallic measuring ring." /></a></p>
+[![Illustrative interface visual for Suit Yourself; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-suit-yourself.svg)](https://github.com/pavanicheja12/Suit-yourself)
 
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/suit-yourself-loop.gif" width="100%" alt="A gentle motion study of the tailoring scene's measuring ring." /></p>
-</details>
+`React` `TypeScript` `Vite`
 
 [View repository](https://github.com/pavanicheja12/Suit-yourself)
 
-<sub>Scope: a 12-route frontend prototype, not a connected marketplace.</sub>
+<sub>Scope: this is a 12-screen frontend prototype, not a live marketplace.</sub>
 
 ---
 
-### 04 / StudentPath
+### StudentPath
 
-**React · JavaScript · Vite · Supabase**
+**Education / Analytics prototype**
 
-A student-journey analytics prototype exploring attendance, assessments, interventions, and role-aware dashboards.
+A student-journey analytics concept for attendance, assessments, interventions, and role-aware dashboards.
 
-<p align="center"><a href="https://github.com/pavanicheja12/student-ai"><img src="./assets/crimson-noir/studentpath.jpg" width="100%" alt="A rising path of geometric learning milestones connected by a crimson guide rail." /></a></p>
+[![Illustrative student-support dashboard with fictional interface elements; no real student data.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-studentpath.svg)](https://github.com/pavanicheja12/student-ai)
 
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/studentpath-loop.gif" width="100%" alt="A small crimson marker travels along the StudentPath learning route." /></p>
-</details>
+`React` `JavaScript` `Vite` `Supabase`
 
 [View repository](https://github.com/pavanicheja12/student-ai)
 
-<sub>Scope: prototype only; indicators are not diagnoses or validated predictions, and no real student data is shown.</sub>
+<sub>Scope: a prototype with no claimed school deployment or real student outcomes.</sub>
 
 ---
 
-### 05 / SKINVERSE
+## My approach
 
-**React · TypeScript · Vite · Express · Google GenAI SDK**
+**01 / Understand** - clarify the user, task, and constraints before adding features.
 
-An AI-assisted skincare education and routine-tracking prototype for ingredient reviews, routine planning, and learning.
+**02 / Design** - organize information and interactions so the next step feels clear.
 
-<p align="center"><a href="https://github.com/pavanicheja12/SKINVERSE"><img src="./assets/crimson-noir/skinverse.jpg" width="100%" alt="Three glass skincare vessels arranged in a dark studio with restrained crimson highlights." /></a></p>
+**03 / Build and learn** - turn an idea into a working interface, then review what still needs work.
 
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/skinverse-loop.gif" width="100%" alt="A subtle floating highlight moves within the central skincare vessel." /></p>
-</details>
+---
 
-[View repository](https://github.com/pavanicheja12/SKINVERSE)
+## About
 
-<sub>Scope: not clinically validated or diagnostic; AI output can be inaccurate. Photo analysis requires consent and sends submitted images to the configured Gemini API.</sub>
+I'm studying **Computer Science Engineering with an AI & ML specialization** at **Narasaraopet Engineering College**, graduating in **2028**. **CGPA: 8.0/10.**
 
-## Technical toolkit
+I'm interested in frontend engineering and product design internship opportunities where I can contribute, learn from a team, and build useful products.
 
-<p align="center"><img src="./assets/crimson-noir/skills-wall.jpg" width="100%" alt="A dimensional wall of labeled tiles for UI/UX, React, TypeScript, JavaScript, Java, Spring Boot, PostgreSQL, Supabase, Vite, Three.js, Python, and C." /></p>
+**Tools used across project work**
 
-<details>
-<summary>View the motion study</summary>
-<p><img src="./assets/crimson-noir/skills-wall-loop.gif" width="100%" alt="A gentle depth shift across the layered technical skill tiles." /></p>
-</details>
+![Icons for React, TypeScript, JavaScript, Java, Spring, PostgreSQL, Vite, Supabase, Python, C, and GitHub.](https://skillicons.dev/icons?i=react,ts,js,java,spring,postgres,vite,supabase,python,c,github&perline=6)
 
-- **Product &amp; interface:** UI/UX
-- **Frontend:** React, TypeScript, JavaScript, Vite
-- **Backend, data &amp; AI integration:** Java, Spring Boot, PostgreSQL, Redis, Supabase, Express, Google GenAI SDK
-- **Foundations &amp; visual tools:** Python, C, Git/GitHub, Three.js
+<sub>These are tools used across the projects shown here, not a claim of equal proficiency in each.</sub>
 
-<sub>This list reflects technologies and methods used in the work shown here, not a claim of equal proficiency in each.</sub>
+---
 
-## Let's build something thoughtful
+## Let's make something thoughtful.
 
-<p align="center"><img src="./assets/crimson-noir/closing-panel.jpg" width="100%" alt="A minimal 3D closing scene with a silver PC monogram and a final crimson light line." /></p>
+Open to software engineering and product design internships.
 
-Open to **software engineering** and **product design** internship opportunities.
+[Email Pavani](mailto:pavanicheja12@gmail.com) / [Connect on LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Explore GitHub](https://github.com/pavanicheja12)
 
-<p align="center"><a href="mailto:pavanicheja12@gmail.com">Email Pavani</a> / <a href="https://www.linkedin.com/in/pavani-cheja-44b1a636b/">Connect on LinkedIn</a> / <a href="https://the-digital-archive.ai.studio">Explore portfolio</a> / <a href="https://github.com/pavanicheja12">GitHub</a></p>
-
-<p align="center"><strong>DESIGN WITH INTENT / BUILD WITH CARE</strong></p>
-
-<sub>Each project visual is an original stylized real-time 3D interpretation, not a product screenshot. GitHub displays exported images and looping GIFs only; interactive 3D is not running inside this README.</sub>
+**DESIGN WITH INTENT / BUILD WITH CARE**
