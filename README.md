@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-reveal.svg">
-  <img alt="Pavani Cheja PC monogram identity reveal" src="./assets/identity-static.svg">
+  <img alt="Pavani Cheja living ASCII portrait" src="./assets/identity-static.svg">
 </picture>
 
 ## I think in interfaces. I build in code.
@@ -39,11 +39,6 @@ A responsive product prototype for discovering local tailoring services, explori
 
 **AI-assisted skincare education &amp; routine product**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavanicheja12/SKINVERSE/main/src/assets/images/skinverse_hero_atelier_1797227476393.jpg">
-  <img alt="SKINVERSE skincare product interface visual" src="https://raw.githubusercontent.com/pavanicheja12/SKINVERSE/main/src/assets/images/skinverse_hero_atelier_1797227476393.jpg" width="900">
-</picture>
-
 SKINVERSE explores skin profiles, ingredient review, routine planning, progress tracking, and optional AI-assisted guidance. The experience is explicitly educational rather than diagnostic.
 
 **Role:** Product design · Frontend development · AI experience boundaries
@@ -59,11 +54,6 @@ SKINVERSE explores skin profiles, ingredient review, routine planning, progress 
 ### 03 — STUDENTPATH
 
 **Student journey analytics &amp; role-aware dashboard**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavanicheja12/student-ai/main/src/assets/hero.png">
-  <img alt="StudentPath dashboard hero" src="https://raw.githubusercontent.com/pavanicheja12/student-ai/main/src/assets/hero.png" width="900">
-</picture>
 
 StudentPath brings attendance, assessments, interventions, outcomes, and role-aware information into a single education dashboard. Risk indicators are prompts for human review, not validated predictions.
 
