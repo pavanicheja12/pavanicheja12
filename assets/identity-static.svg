@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pavani Cheja digital identity</title>
+  <desc id="desc">Cyan particle monogram forming a PC symbol.</desc>
+  <rect width="960" height="300" rx="18" fill="#080D18"/>
+  <g fill="none" stroke="#1C8DB5" stroke-width="1" opacity=".25"><path d="M70 150H890"/><path d="M480 20V260"/></g>
+  <g fill="#A5F3FC">
+    <circle cx="410" cy="74" r="7"/><circle cx="410" cy="96" r="7"/><circle cx="410" cy="118" r="7"/><circle cx="410" cy="140" r="7"/><circle cx="410" cy="162" r="7"/><circle cx="410" cy="184" r="7"/><circle cx="410" cy="206" r="7"/>
+    <circle cx="432" cy="74" r="7"/><circle cx="454" cy="74" r="7"/><circle cx="476" cy="74" r="7"/><circle cx="476" cy="96" r="7"/><circle cx="476" cy="118" r="7"/><circle cx="454" cy="118" r="7"/><circle cx="432" cy="118" r="7"/>
+    <circle cx="524" cy="74" r="7"/><circle cx="546" cy="74" r="7"/><circle cx="568" cy="96" r="7"/><circle cx="568" cy="118" r="7"/><circle cx="568" cy="140" r="7"/><circle cx="568" cy="162" r="7"/><circle cx="546" cy="184" r="7"/><circle cx="524" cy="184" r="7"/>
+  </g>
+  <text x="480" y="248" text-anchor="middle" fill="#E6F1FF" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="7">PAVANI CHEJA</text>
+</svg>
