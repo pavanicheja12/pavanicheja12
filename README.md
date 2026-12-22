@@ -1,9 +1,11 @@
 # PAVANI CHEJA
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-reveal.svg">
-  <img alt="Pavani Cheja living ASCII portrait" src="./assets/identity-static.svg">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-reveal.svg">
+    <img alt="Pavani Cheja living ASCII portrait" src="./assets/identity-static.svg" width="280">
+  </picture>
+</p>
 
 ## I think in interfaces. I build in code.
 
