@@ -2,8 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-reveal.svg">
-    <img alt="Pavani Cheja living ASCII portrait" src="./assets/identity-static.svg" width="280">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/identity-static.jpg">
+    <source type="image/gif" srcset="./assets/identity-reveal.gif">
+    <img alt="Pavani Cheja's portrait emerging from silver particles" src="./assets/identity-static.jpg" width="320" height="320">
   </picture>
 </p>
 
