@@ -1,91 +1,138 @@
-<img align="right" src="https://avatars.githubusercontent.com/u/234456698?v=4&size=400" width="220" alt="Pavani Cheja" />
+# PAVANI CHEJA
 
-# I think in interfaces.<br/>I build in code.
+## I think in interfaces. I build in code.
 
-**PAVANI CHEJA** / UI/UX DESIGNER / DESIGN ENGINEER / ASPIRING SOFTWARE DEVELOPER / CSE (AI & ML) / INDIA
+**UI/UX Designer | Product Design | Frontend Development**
 
-I'm a computer science student exploring how thoughtful interface design and practical software engineering can make digital products easier to use.
+Computer Science Engineering student — Artificial Intelligence & Machine Learning.
 
-[LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Email](mailto:pavanicheja12@gmail.com) / [Repositories](https://github.com/pavanicheja12?tab=repositories)
+> "I turn ideas into thoughtful digital products through interface design, visual storytelling, and practical engineering."
 
-<br clear="right" />
-
----
-
-## Selected work
-
-Three projects showing how I approach transactional systems, asynchronous work, and user-centered product flows.
-
-### 01 / [E-commerce Platform](https://github.com/pavanicheja12/E-commerce)
-
-**Backend engineering / Admin console**
-
-A Java 21 and Spring Boot commerce backend with a React and TypeScript admin console. It covers catalog, inventory reservations, checkout, and idempotent payment and webhook handling.
-
-[![Illustrative commerce architecture showing catalog, stock reservation, orders, sandbox payments, PostgreSQL, and Redis; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-ecommerce.svg)](https://github.com/pavanicheja12/E-commerce)
-
-`Java 21` `Spring Boot` `PostgreSQL` `Redis` `React` `TypeScript`
-
-<sub>Scope: payment and webhook flows use a sandbox gateway; the React app is an admin console, not a customer storefront.</sub>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-191919?style=flat-square&logo=linkedin&logoColor=E8E8E8)](https://www.linkedin.com/in/pavani-cheja-44b1a636b/)
+[![Email](https://img.shields.io/badge/Email-Contact-C52C3B?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:pavanicheja12@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-191919?style=flat-square&logo=github&logoColor=E8E8E8)](https://github.com/pavanicheja12)
 
 ---
 
-### 02 / [Distributed Job Scheduler](https://github.com/pavanicheja12/job-distribution)
+## 01 / SELECTED WORK
 
-**Backend systems / Operations dashboard**
-
-A Java and Spring Boot scheduler with PostgreSQL persistence, separate workers, retry handling, and a React operations dashboard.
-
-[![Illustrative system visual for the Distributed Job Scheduler; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-job-distribution.svg)](https://github.com/pavanicheja12/job-distribution)
-
-`Java` `Spring Boot` `PostgreSQL` `React`
-
-<sub>Scope: included job handlers are simulations, not live integrations.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Suit Yourself</h3>
+      <p><strong>Fashion-tech product / UI & UX prototype</strong></p>
+      <p>A 12-route React experience for discovering local tailors and exploring booking and order-tracking flows.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Three.js</code></p>
+      <p><strong>Status:</strong> Frontend prototype — no connected marketplace backend.</p>
+      <p><a href="https://github.com/pavanicheja12/Suit-yourself">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>SKINVERSE</h3>
+      <p><strong>AI-assisted skincare product</strong></p>
+      <p>An education and routine-tracking prototype for skin profiles, ingredient review, progress logging, and educational guidance.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Express</code> <code>Gemini API</code></p>
+      <p><strong>Status:</strong> Prototype — AI output is not medical diagnosis.</p>
+      <p><a href="https://github.com/pavanicheja12/SKINVERSE">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>StudentPath</h3>
+      <p><strong>Education analytics / Dashboard</strong></p>
+      <p>A role-aware React dashboard that brings attendance, assessments, interventions, and student growth information into a single product experience.</p>
+      <p><code>React</code> <code>JavaScript</code> <code>Supabase</code></p>
+      <p><strong>Status:</strong> Prototype — real database isolation requires migration and account testing.</p>
+      <p><a href="https://github.com/pavanicheja12/student-ai">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Distributed Job Scheduler</h3>
+      <p><strong>Backend systems / Operations dashboard</strong></p>
+      <p>A PostgreSQL-backed scheduler and React operations dashboard for job submission, worker coordination, retries, and execution visibility.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></p>
+      <p><strong>Status:</strong> Portfolio/demo — included job handlers are simulations.</p>
+      <p><a href="https://github.com/pavanicheja12/job-distribution">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ApexCommerce</h3>
+      <p><strong>E-commerce backend / Admin console</strong></p>
+      <p>A transactional commerce system with catalog, inventory, checkout, sandbox payment flows, JWT security, and an admin dashboard.</p>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Redis</code> <code>React</code></p>
+      <p><strong>Status:</strong> Working project — external payment calls are sandboxed.</p>
+      <p><a href="https://github.com/pavanicheja12/E-commerce">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Pavani Archive</h3>
+      <p><strong>Creative developer portfolio</strong></p>
+      <p>A dark, editorial portfolio with GitHub-curated project exhibits, case-study navigation, and a restrained architectural visual system.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Three.js</code></p>
+      <p><strong>Status:</strong> Personal portfolio application.</p>
+      <p><a href="https://github.com/pavanicheja12/PORTFOILO">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 03 / [Suit Yourself](https://github.com/pavanicheja12/Suit-yourself)
+## 02 / DESIGN PHILOSOPHY
 
-**Service discovery / Frontend prototype**
-
-A responsive 12-route React and TypeScript prototype for discovering local tailors and exploring custom-clothing service flows.
-
-[![Illustrative interface visual for Suit Yourself; not a product screenshot.](https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/main/assets/project-suit-yourself.svg)](https://github.com/pavanicheja12/Suit-yourself)
-
-`React` `TypeScript` `Vite`
-
-<sub>Scope: frontend prototype only; it is not a connected marketplace.</sub>
+| 01 — UNDERSTAND | 02 — DESIGN | 03 — BUILD & REFINE |
+|---|---|---|
+| Understand users, requirements, problems, and constraints. | Create clear information architecture and meaningful interactions. | Turn concepts into working experiences and improve them through review. |
 
 ---
 
-## My approach
+## 03 / TOOLKIT
 
-**01 / Understand** - clarify the user, task, and constraints before adding features.
+**DESIGN**
 
-**02 / Design** - organize information and interactions so the next step feels clear.
+Design process: wireframing, interface exploration, visual hierarchy, responsive layouts, and usability review.
 
-**03 / Build and learn** - turn an idea into a working interface, then review what still needs work.
+**FRONTEND**
 
----
+![Frontend tools](https://skillicons.dev/icons?i=html,css,js,ts,react,vite&perline=6)
 
-## About
+**BACKEND & DATA**
 
-I'm studying **Computer Science Engineering with an AI & ML specialization** at **Narasaraopet Engineering College**, graduating in **2028**. **CGPA: 8.0/10.**
+![Backend tools](https://skillicons.dev/icons?i=java,spring,python,postgres,supabase&perline=6)
 
-I'm interested in frontend engineering and product design internship opportunities where I can contribute, learn from a team, and build useful products.
+**WORKFLOW**
 
-**Tools used across project work**
+![Workflow tools](https://skillicons.dev/icons?i=git,github,vscode&perline=6)
 
-![Icons for React, TypeScript, JavaScript, Java, Spring, PostgreSQL, Vite, Supabase, Python, C, and GitHub.](https://skillicons.dev/icons?i=react,ts,js,java,spring,postgres,vite,supabase,python,c,github&perline=6)
-
-<sub>These are tools used across the projects shown here, not a claim of equal proficiency in each.</sub>
+<sub>Only technologies evidenced in project source are included.</sub>
 
 ---
 
-## Let's make something thoughtful.
+## 04 / CURRENT FOCUS
 
-Open to software engineering and product design internships.
+- Deepening product thinking and interface craft across the portfolio.
+- Improving responsive systems and accessibility.
+- Connecting frontend experiences to reliable backend contracts.
+- Learning to document prototypes honestly and clearly.
 
-[Email Pavani](mailto:pavanicheja12@gmail.com) / [Connect on LinkedIn](https://www.linkedin.com/in/pavani-cheja-44b1a636b/) / [Explore GitHub](https://github.com/pavanicheja12)
+---
+
+## 05 / GITHUB ACTIVITY
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pavanicheja12&show_icons=true&hide_border=true&title_color=ffffff&text_color=a7a7a7&icon_color=C52C3B&bg_color=111214&ring_color=C52C3B">
+  <img alt="Pavani Cheja GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=pavanicheja12&show_icons=true&hide_border=true&title_color=111214&text_color=555555&icon_color=C52C3B&bg_color=ffffff">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanicheja12&layout=compact&hide_border=true&title_color=ffffff&text_color=a7a7a7&bg_color=111214">
+  <img alt="Pavani Cheja top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanicheja12&layout=compact&hide_border=true&title_color=111214&text_color=555555&bg_color=ffffff">
+</picture>
+
+---
+
+## 06 / CONTACT
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pavani--cheja-191919?style=flat-square&logo=linkedin&logoColor=E8E8E8)](https://www.linkedin.com/in/pavani-cheja-44b1a636b/)
+[![Email](https://img.shields.io/badge/pavanicheja12@gmail.com-C52C3B?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:pavanicheja12@gmail.com)
+
+### Let's make something thoughtful.
 
 **DESIGN WITH INTENT / BUILD WITH CARE**
