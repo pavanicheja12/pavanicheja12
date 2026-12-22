@@ -117,6 +117,11 @@ Design process: wireframing, interface exploration, visual hierarchy, responsive
 ## 05 / GITHUB ACTIVITY
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img alt="Pavani Cheja 3D contribution calendar" src="./profile-3d-contrib/profile-green.svg">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pavanicheja12&show_icons=true&hide_border=true&title_color=ffffff&text_color=a7a7a7&icon_color=C52C3B&bg_color=111214&ring_color=C52C3B">
   <img alt="Pavani Cheja GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=pavanicheja12&show_icons=true&hide_border=true&title_color=111214&text_color=555555&icon_color=C52C3B&bg_color=ffffff">
 </picture>
@@ -124,6 +129,11 @@ Design process: wireframing, interface exploration, visual hierarchy, responsive
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanicheja12&layout=compact&hide_border=true&title_color=ffffff&text_color=a7a7a7&bg_color=111214">
   <img alt="Pavani Cheja top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanicheja12&layout=compact&hide_border=true&title_color=111214&text_color=555555&bg_color=ffffff">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/output/github-snake-dark.svg">
+  <img alt="Pavani Cheja contribution snake" src="https://raw.githubusercontent.com/pavanicheja12/pavanicheja12/output/github-snake-light.svg">
 </picture>
 
 ---
