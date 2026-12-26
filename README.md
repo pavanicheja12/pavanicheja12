@@ -157,6 +157,32 @@ Design process: wireframes, interface exploration, visual hierarchy, responsive 
 
 ---
 
+## ACHIEVEMENTS &amp; DESIGN MILESTONES
+
+<sub>CURRENT LEARNING MILESTONES</sub>
+
+| Achievement | Focus Area | Description | Status |
+|:---|:---|:---|:---:|
+| **Creative Design Explorer** | Visual exploration | Developing composition, colour and digital aesthetics through Figma and Canva. | In progress |
+| **UI Design Learner** | Interface fundamentals | Practising layout, visual hierarchy, responsive thinking and interface structure. | In progress |
+| **Visual Storytelling** | Communication | Communicating ideas through imagery, structure and deliberate visual rhythm. | In progress |
+| **Design Thinking Enthusiast** | Problem solving | Framing design problems and exploring user-centred creative decisions. | In progress |
+| **Interface Prototyping** | Interaction design | Turning interface concepts into structured, testable Figma prototypes. | In progress |
+| **Portfolio Builder** | Case-study presentation | Documenting process, prototypes and growing design capability with clarity. | In progress |
+
+<sub>FUTURE GOALS</sub>
+
+| Milestone | Target | Category | Status |
+|:---|:---|:---|:---:|
+| Figma projects | Complete 5 Figma UI projects | Interface design | Not started |
+| Mobile applications | Design 3 mobile app interfaces | UX/UI | Not started |
+| UX case studies | Create 2 UX case studies | Research and process | Not started |
+| Responsive website | Build a responsive website design | Web UI | Not started |
+| Usability testing | Complete a usability testing project | Validation | Not started |
+| Design system | Develop a personal design system | System design | Not started |
+
+---
+
 ## 05 / CONTRIBUTION HISTORY
 
 Real public GitHub contributions · No fabricated activity
